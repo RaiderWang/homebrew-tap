@@ -1,9 +1,9 @@
 cask "power-editor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.9"
-  sha256 arm:   "f82a431b9bbf011a474963cf3cd668c774b3d3a3c920c578ee78a12598ef99ae",
-         intel: "4409d0788ef99b8c5c112ee261f11a6962f570eb392988bed5e5f3728dc512af"
+  version "0.3.2"
+  sha256 arm:   "146a8d497190d99072ce8afe097d268e85760376bf93208cb7b58254e5640a0d",
+         intel: "b1e72e2aab7dacbba9ffd7f1f79fe6fcbad1ec70efbe6c68903f8f4fa060ee7b"
 
   url "https://github.com/RaiderWang/power-editor/releases/download/v#{version}/Power.Editor_#{version}_#{arch}.dmg"
   name "Power Editor"
@@ -17,10 +17,8 @@ cask "power-editor" do
 
   app "Power Editor.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Power Editor.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Power Editor.app"]
   end
 
   zap trash: [
