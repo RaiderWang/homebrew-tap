@@ -1,9 +1,9 @@
 cask "power-editor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.2"
-  sha256 arm:   "146a8d497190d99072ce8afe097d268e85760376bf93208cb7b58254e5640a0d",
-         intel: "b1e72e2aab7dacbba9ffd7f1f79fe6fcbad1ec70efbe6c68903f8f4fa060ee7b"
+  version "0.3.3"
+  sha256 arm:   "f144ec5405909c799b65f3aa4fdcc93ac1e37505bfbddd7cbe5cbca0db8a2360",
+         intel: "f8143b14d7587ea6ab99b07802dfd0b06158f07b663cc49458b208b5a800ca6a"
 
   url "https://github.com/RaiderWang/power-editor/releases/download/v#{version}/Power.Editor_#{version}_#{arch}.dmg"
   name "Power Editor"
