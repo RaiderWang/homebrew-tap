@@ -1,9 +1,9 @@
 cask "pidesk" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.1"
-  sha256 arm:   "b7902253f3c7bef96b620d92ce11710f82c39aa966f301e8609df4200accf249",
-         intel: "ec3c43dbfe8688e7c82531ddc8e4d2bbaabc3851c5e998e9bea938b278a3e89e"
+  version "0.5.2"
+  sha256 arm:   "9d6b641252ddc57d2745ccc1d75cdf37105ab58778cc80cff33aa6b96fe51e4e",
+         intel: "9c2b1fa2e19434f55985fd051dfceb63ecd24e23eb8c225e7d3f733dadb1a965"
 
   url "https://github.com/RaiderWang/pidesk/releases/download/v#{version}/PiDesk_#{version}_#{arch}.dmg"
   name "PiDesk"
